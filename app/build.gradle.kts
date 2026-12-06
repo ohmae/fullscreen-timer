@@ -34,7 +34,6 @@ android {
         versionCode = versionMajor * 10000 + versionMinor * 100 + versionPatch
         versionName = "$versionMajor.$versionMinor.$versionPatch"
         base.archivesName.set("$applicationName-$versionName")
-        multiDexEnabled = true
     }
     buildTypes {
         debug {
@@ -111,6 +110,7 @@ dependencies {
 
     implementation(libs.hiltAndroid)
     ksp(libs.hiltAndroidCompiler)
+    ksp(libs.kotlinMetadataJvm)
 
     implementation(libs.colorChooser)
     implementation(libs.androidxProfileinstaller)
